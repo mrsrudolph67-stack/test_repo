@@ -1,0 +1,188 @@
+Exercise overview
+In this exercise, you will learn the foundations of JavaScript by writing small programs, receiving user input, performing calculations, and making decisions with code.
+
+Your goal: Create a JavaScript file called basics.js and complete all 10 questions in order.
+What you will practise
+- Variables: let, const
+- Data types: strings, numbers, booleans
+- Output using console.log()
+- User input using prompt()
+- Arithmetic operators
+- Comparison and logical operators
+- Conditional statements: if, else if, else
+- Control structures: for and while loops
+- Combining fundamentals into a small program
+Part 1 — JavaScript fundamentals
+Questions 1–4 · Variables, data types and calculations
+Question 1: Personal introduction
+Create a program that stores information about yourself in variables and displays it in the console.
+
+Requirements:
+1. Create a variable called firstName containing your first name.
+2. Create a variable called age containing your age.
+3. Create a variable called isStudent containing a Boolean value.
+4. Use console.log() to display all three variables.
+5. Display a sentence such as My name is Alex and I am 20 years old.
+Concepts: let, const, strings, numbers, booleans and output.
+
+Hint: Use string concatenation with + or a template literal with backticks.
+
+Question 2: Basic calculator
+Create a program that stores two numbers and calculates their results.
+
+Requirements:
+1. Create two variables, num1 and num2.
+2. Calculate their sum.
+3. Calculate their difference.
+4. Calculate their product.
+5. Calculate their quotient.
+6. Display each result with a descriptive message.
+Example values: num1 = 20 and num2 = 5.
+
+Hint: Practise the operators +, -, * and /.
+
+Question 3: User input and type conversion
+Write a program that asks the user for their name and age.
+
+Requirements:
+1. Ask for the user's name using prompt().
+2. Ask for their age using prompt().
+3. Convert the age into a number.
+4. Calculate how old the user will be in five years.
+5. Display a personalised message with the result.
+Hint: Use Number() to convert numeric input from a string into a number.
+
+Question 4: Calculate a shopping bill
+A customer purchases three products. Write a program to calculate the total cost.
+
+Requirements:
+1. Store the prices of three products in variables.
+2. Calculate the total price.
+3. Calculate a 15% discount on the total.
+4. Calculate the final price after the discount.
+5. Display the original total, discount amount and final total.
+Example: If the total is R200, the discount is R30 and the final total is R170.
+
+Hint: Discount = total × 0.15. Final price = total − discount.
+
+Part 2 — Control structures
+Questions 5–8 · Making decisions and repeating instructions
+Question 5: Check a student's mark
+Create a program that determines whether a student has passed or failed.
+
+Requirements:
+1. Store a mark between 0 and 100 in a variable called mark.
+2. If the mark is 50 or higher, display "You passed!".
+3. If the mark is below 50, display "You failed.".
+4. If the mark is below 0 or above 100, display "Invalid mark.".
+Example outputs:
+- Mark of 75 → You passed!
+- Mark of 35 → You failed.
+- Mark of 110 → Invalid mark.
+Concepts: if, else and comparison operators.
+
+Question 6: Number classification
+Write a program that checks whether a number is positive, negative or zero, and whether it is even or odd.
+
+Requirements:
+1. Create a variable called number.
+2. Use if, else if and else to classify the number as positive, negative or zero.
+3. Use the remainder operator % to determine whether the number is even or odd.
+4. Display the results.
+Example: For the number 8, your program should display:
+The number is positive.
+The number is even.
+
+
+Concepts: conditional statements, % and the strict equality operator ===.
+
+Question 7: Grade calculator
+Create a program that converts a student's percentage into a grade.
+
+Requirements:
+
+Use an if...else if...else structure with the following grading scale:
+Mark	Grade
+80–100	A
+70–79	B
+60–69	C
+50–59	D
+0–49	F
+
+Your program must also reject marks below 0 or above 100.
+
+Example: A mark of 84 should display Your grade is A.
+
+Hint: Check the highest grade first. This helps you understand how conditional statements are evaluated in order.
+
+Question 8: Multiplication table
+Create a program that displays the multiplication table for a number entered by the user.
+
+Requirements:
+1. Ask the user to enter a number.
+2. Use a for loop that counts from 1 to 10.
+3. Multiply the chosen number by each counter value.
+4. Display each calculation.
+Example: If the user enters 3, the output should look like this:
+3 x 1 = 3
+3 x 2 = 6
+3 x 3 = 9
+...
+3 x 10 = 30
+
+
+Concepts: for loops, counters and arithmetic.
+
+Part 3 — Loops and combined challenges
+Questions 9–10 · Repetition and problem-solving
+Question 9: Countdown timer
+Create a countdown using a while loop.
+
+Requirements:
+1. Create a variable called countdown and set it to 10.
+2. Use a while loop that continues while the countdown is greater than 0.
+3. Display the current countdown number.
+4. Decrease the countdown by 1 each time the loop runs.
+5. Once the loop finishes, display "Blast off!".
+Expected output:
+10
+9
+8
+...
+2
+1
+Blast off!
+
+
+Important: Remember to update the counter inside the loop so that it eventually stops.
+
+Question 10: Simple login system
+Create a basic login program that checks a username and password.
+
+Requirements:
+1. Store an expected username and password in variables.
+2. Ask the user to enter a username and password.
+3. Use if and else to check whether both values match.
+4. If both match, display "Login successful!".
+5. Otherwise, display "Incorrect username or password.".
+6. Add a variable called attempts and use a loop to allow a maximum of three attempts.
+7. Stop asking for input when the login succeeds or the attempts run out.
+Concepts: variables, prompt(), logical AND (&&), conditionals and loops.
+
+
+Quick reference guide
+Use this guide while completing the questions. Try writing your own code before looking up examples.
+JavaScript feature	Purpose
+let age = 20;	Creates a variable that can be reassigned
+const name = "Alex";	Creates a variable that cannot be reassigned
+console.log(age);	Displays a value in the console
+prompt("Enter age");	Requests input in a browser
+Number("20")	Converts a numeric string to a number
+if (age >= 18)	Checks whether a condition is true
+else if (...)	Checks another condition if the previous one was false
+else	Runs when the preceding conditions are false
+for (...)	Repeats instructions using a loop
+while (...)	Repeats while a condition remains true
+&&	Requires both conditions to be true
+%	Returns the remainder after division
+===	Checks strict equality
